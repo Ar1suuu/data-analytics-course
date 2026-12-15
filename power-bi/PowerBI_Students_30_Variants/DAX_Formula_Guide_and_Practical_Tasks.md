@@ -1,4 +1,4 @@
-# DAX Formula Guide and Practical Tasks
+# qDAX Formula Guide and Practical Tasks
 
 Справочник дополняет 30 индивидуальных проектов: здесь подробно объяснены функции с общими примерами, а формулы своих мер студент составляет сам по заданию проекта. Примеры основаны на условной модели: `Sales` (sale_id, customer_id, product_id, sale_date, quantity, unit_price, amount), `Customers` (customer_id, city), `Products` (product_id, cost), `Calendar` (date).
 
