@@ -1,0 +1,41 @@
+supplier_id,supplier_name,country,reliability_score
+SUP-0001,Supplier 1,Russia,83.26
+SUP-0002,Supplier 2,,77.75
+SUP-0003,Supplier 3,Kazakhstan,67.18
+SUP-0004,Supplier 4,China,76.04
+SUP-0005,Supplier 5,Turkey,81.06
+SUP-0006,Supplier 6  ,Turkey,95.91
+SUP-0007,Supplier 7,Turkey,71.71
+SUP-0008,Supplier 8,China,65.49
+SUP-0009,Supplier 9,Turkey,66.29
+SUP-0010,Supplier 10,Russia,69.58
+SUP-0011,Supplier 11  ,,84.85
+SUP-0012,Supplier 12,Kazakhstan,65.91
+SUP-0013,Supplier 13,Turkey,60.57
+SUP-0014,Supplier 14,,97.52
+SUP-0015,Supplier 15,,83.84
+SUP-0016,Supplier 16,Turkey,71.59
+SUP-0017,Supplier 17,,85.91
+SUP-0018,Supplier 18,Turkey,60.81
+SUP-0019,Supplier 19,Russia,85.47
+SUP-0020,Supplier 20  ,Russia,85.39
+SUP-0021,Supplier 21,China,84.61
+SUP-0022,Supplier 22,Turkey,87.79
+SUP-0023,Supplier 23,Turkey,86.08
+SUP-0024,Supplier 24,China,99.34
+SUP-0025,Supplier 25,Kazakhstan,69.69
+SUP-0026,Supplier 26,Russia,77.1
+SUP-0027,Supplier 27,Turkey,82.95
+SUP-0028,Supplier 28,Turkey,83.9
+SUP-0029,Supplier 29,Russia,79.84
+SUP-0030,Supplier 30,Kazakhstan,91.19
+SUP-0031,Supplier 31,Russia,67.92
+SUP-0032,Supplier 32  ,,73.56
+SUP-0033,Supplier 33,China,61.83
+SUP-0034,Supplier 34,Kazakhstan,63.09
+SUP-0035,Supplier 35,Russia,94.78
+SUP-0036,Supplier 36,Turkey,99.54
+SUP-0037,Supplier 37,Turkey,79.9
+SUP-0038,Supplier 38,Kazakhstan,97.85
+SUP-0039,Supplier 39,Russia,70.12
+SUP-0040,Supplier 40  ,Kazakhstan,66.47

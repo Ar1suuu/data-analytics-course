@@ -1,0 +1,31 @@
+restaurant_id,restaurant_name,city,cuisine
+RST-0001,Restaurant 1,Almaty,Local
+RST-0002,Restaurant 2,,Local
+RST-0003,Restaurant 3,Almaty,Asian
+RST-0004,Restaurant 4,Astana,European
+RST-0005,Restaurant 5  ,Karaganda,Fast Food
+RST-0006,Restaurant 6,,European
+RST-0007,Restaurant 7,Karaganda,Fast Food
+RST-0008,Restaurant 8,,European
+RST-0009,Restaurant 9,Almaty,European
+RST-0010,Restaurant 10  ,Karaganda,Fast Food
+RST-0011,Restaurant 11,Karaganda,European
+RST-0012,Restaurant 12,Almaty,European
+RST-0013,Restaurant 13,Karaganda,Local
+RST-0014,Restaurant 14,Almaty,Fast Food
+RST-0015,Restaurant 15,Almaty,European
+RST-0016,Restaurant 16,Almaty,Fast Food
+RST-0017,Restaurant 17,Almaty,European
+RST-0018,Restaurant 18,Astana,Local
+RST-0019,Restaurant 19,Karaganda,European
+RST-0020,Restaurant 20,Karaganda,Fast Food
+RST-0021,Restaurant 21  ,Karaganda,Local
+RST-0022,Restaurant 22,Astana,Local
+RST-0023,Restaurant 23,Karaganda,European
+RST-0024,Restaurant 24,Astana,Asian
+RST-0025,Restaurant 25,Almaty,Asian
+RST-0026,Restaurant 26,Astana,European
+RST-0027,Restaurant 27  ,Karaganda,Local
+RST-0028,Restaurant 28,Astana,European
+RST-0029,Restaurant 29,Almaty,Fast Food
+RST-0030,Restaurant 30,Karaganda,Fast Food

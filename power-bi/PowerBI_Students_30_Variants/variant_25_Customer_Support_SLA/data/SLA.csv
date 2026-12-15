@@ -1,0 +1,5 @@
+sla_id,priority,target_hours
+SLA-0001,Low,72
+SLA-0002,Medium,48
+SLA-0003,High,24
+SLA-0004,Critical,4

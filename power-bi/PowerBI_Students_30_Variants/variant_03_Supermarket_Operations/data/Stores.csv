@@ -1,0 +1,26 @@
+store_id,store_name,city,region,store_size_m2
+STR-0001,Store 1,Shymkent,North,639
+STR-0002,Store 2,Astana,South,121
+STR-0003,Store 3,Almaty,West,866
+STR-0004,Store 4,Astana,West,804
+STR-0005,Store 5,Almaty,South,155
+STR-0006,Store 6,Shymkent,South,346
+STR-0007,Store 7,Almaty,South,673
+STR-0008,Store 8,Karaganda,West,636
+STR-0009,Store 9,Shymkent,North,919
+STR-0010,Store 10,Karaganda,West,513
+STR-0011,Store 11,Shymkent,West,809
+STR-0012,Store 12,Karaganda,South,111
+STR-0013,Store 13,Shymkent,West,581
+STR-0014,Store 14,Almaty,North,515
+STR-0015,Store 15,Shymkent,East,653
+STR-0016,Store 16,Shymkent,North,707
+STR-0017,Store 17,Astana,East,744
+STR-0018,Store 18,Astana,West,864
+STR-0019,Store 19,Astana,West,306
+STR-0020,Store 20,Astana,South,986
+STR-0021,Store 21,Almaty,West,878
+STR-0022,Store 22,Shymkent,West,101
+STR-0023,Store 23,Astana,East,776
+STR-0024,Store 24,Astana,West,499
+STR-0025,Store 25,Almaty,East,826

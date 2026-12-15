@@ -1,0 +1,9 @@
+cinema_id,cinema_name,city,screens
+CIN-0001,Cinema 1,,11
+CIN-0002,Cinema 2,,10
+CIN-0003,Cinema 3,Astana,5
+CIN-0004,Cinema 4,Astana,7
+CIN-0005,Cinema 5,Almaty,5
+CIN-0006,Cinema 6,Astana,11
+CIN-0007,Cinema 7,Astana,9
+CIN-0008,Cinema 8,Karaganda,9

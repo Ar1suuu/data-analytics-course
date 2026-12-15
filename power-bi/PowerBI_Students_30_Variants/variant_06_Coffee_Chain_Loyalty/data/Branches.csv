@@ -1,0 +1,13 @@
+branch_id,branch_name,city,region
+BR-0001,Branch 1,Almaty,West
+BR-0002,Branch 2,Astana,East
+BR-0003,Branch 3,Astana,East
+BR-0004,Branch 4,Almaty,West
+BR-0005,Branch 5,Almaty,North
+BR-0006,Branch 6,Almaty,West
+BR-0007,Branch 7,Karaganda,South
+BR-0008,Branch 8,Astana,South
+BR-0009,Branch 9,Karaganda,West
+BR-0010,Branch 10,Astana,South
+BR-0011,Branch 11,Karaganda,West
+BR-0012,Branch 12,Karaganda,South

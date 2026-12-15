@@ -1,0 +1,11 @@
+branch_id,branch_name,city,capacity
+BR-0001,Branch 1,Almaty,285
+BR-0002,Branch 2,Astana,101
+BR-0003,Branch 3,Astana,181
+BR-0004,Branch 4,Karaganda,450
+BR-0005,Branch 5,Almaty,418
+BR-0006,Branch 6,Almaty,144
+BR-0007,Branch 7,Almaty,225
+BR-0008,Branch 8,Karaganda,395
+BR-0009,Branch 9,Karaganda,460
+BR-0010,Branch 10,Astana,285

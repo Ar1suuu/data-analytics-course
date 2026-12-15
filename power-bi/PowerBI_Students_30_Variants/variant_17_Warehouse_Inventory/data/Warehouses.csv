@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,city,capacity
+WH-0001,Warehouse 1,Almaty,6650
+WH-0002,Warehouse 2,Almaty,40215
+WH-0003,Warehouse 3,Astana,38517
+WH-0004,Warehouse 4,Karaganda,42459
+WH-0005,Warehouse 5,Astana,22150
+WH-0006,Warehouse 6,Karaganda,12490
+WH-0007,Warehouse 7,Karaganda,24482
+WH-0008,Warehouse 8,Almaty,8242

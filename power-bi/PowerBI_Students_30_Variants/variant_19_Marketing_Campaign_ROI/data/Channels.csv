@@ -1,0 +1,9 @@
+channel_id,channel_name,channel_type
+CH-0001,Channel 1,Organic
+CH-0002,Channel 2,Organic
+CH-0003,Channel 3,Email
+CH-0004,Channel 4,Organic
+CH-0005,Channel 5,Email
+CH-0006,Channel 6,Paid
+CH-0007,Channel 7,Email
+CH-0008,Channel 8,Social

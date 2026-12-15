@@ -1,0 +1,21 @@
+pharmacy_id,pharmacy_name,city,region
+PH-0001,Pharmacy 1,Karaganda,East
+PH-0002,Pharmacy 2,Astana,West
+PH-0003,Pharmacy 3,,West
+PH-0004,Pharmacy 4,,East
+PH-0005,Pharmacy 5,Shymkent,North
+PH-0006,Pharmacy 6,Karaganda,West
+PH-0007,Pharmacy 7,Shymkent,North
+PH-0008,Pharmacy 8,Almaty,East
+PH-0009,Pharmacy 9,Astana,East
+PH-0010,Pharmacy 10,Shymkent,North
+PH-0011,Pharmacy 11,Almaty,South
+PH-0012,Pharmacy 12,Almaty,West
+PH-0013,Pharmacy 13,Astana,North
+PH-0014,Pharmacy 14,Shymkent,East
+PH-0015,Pharmacy 15,Astana,North
+PH-0016,Pharmacy 16,Karaganda,South
+PH-0017,Pharmacy 17,Almaty,East
+PH-0018,Pharmacy 18,Almaty,East
+PH-0019,Pharmacy 19,Shymkent,South
+PH-0020,Pharmacy 20,,East

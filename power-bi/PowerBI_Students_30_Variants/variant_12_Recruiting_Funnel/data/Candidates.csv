@@ -1,0 +1,809 @@
+candidate_id,candidate_name,source,city
+CAN-0001,Candidate 1,Job Board,Remote
+CAN-0002,Candidate 2,Career Site,Almaty
+CAN-0003,Candidate 3,Referral,Remote
+CAN-0004,Candidate 4,Career Site,Almaty
+CAN-0005,Candidate 5,Referral,Remote
+CAN-0006,Candidate 6,Career Site,Astana
+CAN-0007,Candidate 7,Job Board,Almaty
+CAN-0008,Candidate 8,Career Site,Karaganda
+CAN-0009,Candidate 9,Referral,Remote
+CAN-0010,Candidate 10,Referral,Karaganda
+CAN-0011,Candidate 11,Job Board,Almaty
+CAN-0012,Candidate 12,Career Site,Almaty
+CAN-0013,Candidate 13,Career Site,Karaganda
+CAN-0014,Candidate 14,Career Site,Astana
+CAN-0015,Candidate 15,Career Site,Remote
+CAN-0016,Candidate 16,Referral,Astana
+CAN-0017,Candidate 17,Career Site,Astana
+CAN-0018,Candidate 18,Job Board,Astana
+CAN-0019,Candidate 19,Career Site,Remote
+CAN-0020,Candidate 20,Job Board,Karaganda
+CAN-0021,Candidate 21  ,Referral,Remote
+CAN-0022,Candidate 22,Agency,Remote
+CAN-0023,Candidate 23,Referral,Karaganda
+CAN-0024,Candidate 24,Career Site,Remote
+CAN-0025,Candidate 25,Career Site,Karaganda
+CAN-0026,Candidate 26,Career Site,Almaty
+CAN-0027,Candidate 27,Career Site,Almaty
+CAN-0028,Candidate 28,Referral,Almaty
+CAN-0029,Candidate 29,Career Site,Karaganda
+CAN-0030,Candidate 30,Job Board,Almaty
+CAN-0031,Candidate 31,Job Board,Almaty
+CAN-0032,Candidate 32,Job Board,Astana
+CAN-0033,Candidate 33,Job Board,Astana
+CAN-0034,Candidate 34,Job Board,Almaty
+CAN-0035,Candidate 35,Referral,Remote
+CAN-0036,Candidate 36,Career Site,Remote
+CAN-0037,Candidate 37,Career Site,Karaganda
+CAN-0038,Candidate 38,Referral,Almaty
+CAN-0039,Candidate 39,Job Board,Almaty
+CAN-0040,Candidate 40,Job Board,Almaty
+CAN-0041,Candidate 41,Career Site,Remote
+CAN-0042,Candidate 42,Referral,Remote
+CAN-0043,Candidate 43,Referral,Astana
+CAN-0044,Candidate 44,Agency,Karaganda
+CAN-0045,Candidate 45,Job Board,Remote
+CAN-0046,Candidate 46,Agency,Karaganda
+CAN-0047,Candidate 47,Job Board,Almaty
+CAN-0048,Candidate 48,Referral,Remote
+CAN-0049,Candidate 49,Referral,Astana
+CAN-0050,Candidate 50,Career Site,Almaty
+CAN-0051,Candidate 51,Job Board,Astana
+CAN-0052,Candidate 52  ,Job Board,Astana
+CAN-0053,Candidate 53,Career Site,Remote
+CAN-0054,Candidate 54,Job Board,Astana
+CAN-0055,Candidate 55,Career Site,Almaty
+CAN-0056,Candidate 56,Referral,Almaty
+CAN-0057,Candidate 57,Job Board,Karaganda
+CAN-0058,Candidate 58,Career Site,Remote
+CAN-0059,Candidate 59,Job Board,Remote
+CAN-0060,Candidate 60,Career Site,Almaty
+CAN-0061,Candidate 61,Job Board,Astana
+CAN-0062,Candidate 62,Job Board,Almaty
+CAN-0063,Candidate 63,Agency,Remote
+CAN-0064,Candidate 64  ,Career Site,Karaganda
+CAN-0065,Candidate 65,Career Site,Astana
+CAN-0066,Candidate 66,Referral,Remote
+CAN-0067,Candidate 67,Referral,Almaty
+CAN-0068,Candidate 68,Referral,Astana
+CAN-0069,Candidate 69,Job Board,Astana
+CAN-0070,Candidate 70,Referral,Karaganda
+CAN-0071,Candidate 71,Referral,Karaganda
+CAN-0072,Candidate 72,Job Board,Astana
+CAN-0073,Candidate 73,Job Board,
+CAN-0074,Candidate 74,Career Site,Astana
+CAN-0075,Candidate 75,Job Board,Remote
+CAN-0076,Candidate 76,Agency,Almaty
+CAN-0077,Candidate 77,Job Board,Karaganda
+CAN-0078,Candidate 78,Career Site,Astana
+CAN-0079,Candidate 79,Referral,Astana
+CAN-0080,Candidate 80,Referral,Almaty
+CAN-0081,Candidate 81,Agency,Remote
+CAN-0082,Candidate 82,Career Site,Karaganda
+CAN-0083,Candidate 83,Job Board,Almaty
+CAN-0084,Candidate 84,Agency,Almaty
+CAN-0085,Candidate 85,Career Site,Karaganda
+CAN-0086,Candidate 86,Job Board,Karaganda
+CAN-0087,Candidate 87,Job Board,Remote
+CAN-0088,Candidate 88,Job Board,Karaganda
+CAN-0089,Candidate 89,Job Board,Almaty
+CAN-0090,Candidate 90,Job Board,Astana
+CAN-0091,Candidate 91,Job Board,Astana
+CAN-0092,Candidate 92,Referral,Astana
+CAN-0093,Candidate 93,Referral,Karaganda
+CAN-0094,Candidate 94,Job Board,Remote
+CAN-0095,Candidate 95,Job Board,Karaganda
+CAN-0096,Candidate 96,Referral,Astana
+CAN-0097,Candidate 97,Agency,Astana
+CAN-0098,Candidate 98,Agency,Remote
+CAN-0099,Candidate 99,Career Site,Karaganda
+CAN-0100,Candidate 100,Career Site,Remote
+CAN-0101,Candidate 101,Job Board,Astana
+CAN-0102,Candidate 102,Referral,Karaganda
+CAN-0103,Candidate 103,Career Site,Remote
+CAN-0104,Candidate 104,Referral,Remote
+CAN-0105,Candidate 105,Career Site,Almaty
+CAN-0106,Candidate 106,Agency,Remote
+CAN-0107,Candidate 107,Agency,Karaganda
+CAN-0108,Candidate 108,Agency,Astana
+CAN-0109,Candidate 109,Career Site,Karaganda
+CAN-0110,Candidate 110,Career Site,Karaganda
+CAN-0111,Candidate 111,Agency,Almaty
+CAN-0112,Candidate 112,Job Board,Karaganda
+CAN-0113,Candidate 113,Career Site,Karaganda
+CAN-0114,Candidate 114,Career Site,Karaganda
+CAN-0115,Candidate 115,Referral,Almaty
+CAN-0116,Candidate 116,Career Site,Almaty
+CAN-0117,Candidate 117,Referral,Astana
+CAN-0118,Candidate 118,Career Site,Almaty
+CAN-0119,Candidate 119,Referral,Almaty
+CAN-0120,Candidate 120,Job Board,Karaganda
+CAN-0121,Candidate 121,Job Board,Remote
+CAN-0122,Candidate 122,Job Board,Remote
+CAN-0123,Candidate 123,Referral,Karaganda
+CAN-0124,Candidate 124,Job Board,Almaty
+CAN-0125,Candidate 125,Agency,Almaty
+CAN-0126,Candidate 126,Career Site,Astana
+CAN-0127,Candidate 127,Job Board,Almaty
+CAN-0128,Candidate 128,Referral,Almaty
+CAN-0129,Candidate 129,Agency,Karaganda
+CAN-0130,Candidate 130,Referral,Almaty
+CAN-0131,Candidate 131,Referral,Astana
+CAN-0132,Candidate 132,Referral,Karaganda
+CAN-0133,Candidate 133,Referral,Almaty
+CAN-0134,Candidate 134,Career Site,Almaty
+CAN-0135,Candidate 135,Job Board,Astana
+CAN-0136,Candidate 136,Career Site,Remote
+CAN-0137,Candidate 137,Referral,Astana
+CAN-0138,Candidate 138,Job Board,Astana
+CAN-0139,Candidate 139,Career Site,Karaganda
+CAN-0140,Candidate 140,Career Site,Karaganda
+CAN-0141,Candidate 141,Job Board,Remote
+CAN-0142,Candidate 142,Career Site,Remote
+CAN-0143,Candidate 143,Career Site,Almaty
+CAN-0144,Candidate 144,Job Board,Astana
+CAN-0145,Candidate 145,Career Site,Remote
+CAN-0146,Candidate 146,Job Board,Almaty
+CAN-0147,Candidate 147,Career Site,Almaty
+CAN-0148,Candidate 148,Referral,Remote
+CAN-0149,Candidate 149,Agency,Remote
+CAN-0150,Candidate 150,Job Board,Astana
+CAN-0151,Candidate 151,Career Site,Almaty
+CAN-0152,Candidate 152,Job Board,Almaty
+CAN-0153,Candidate 153,Referral,Karaganda
+CAN-0154,Candidate 154  ,Job Board,Remote
+CAN-0155,Candidate 155,Job Board,Karaganda
+CAN-0156,Candidate 156,Agency,Karaganda
+CAN-0157,Candidate 157,Job Board,Astana
+CAN-0158,Candidate 158,Job Board,Almaty
+CAN-0159,Candidate 159,Career Site,Remote
+CAN-0160,Candidate 160,Referral,Astana
+CAN-0161,Candidate 161,Job Board,Almaty
+CAN-0162,Candidate 162,Career Site,Remote
+CAN-0163,Candidate 163,Referral,Astana
+CAN-0164,Candidate 164,Job Board,Astana
+CAN-0165,Candidate 165,Referral,Remote
+CAN-0166,Candidate 166,Job Board,Almaty
+CAN-0167,Candidate 167,Agency,Astana
+CAN-0168,Candidate 168,Job Board,Astana
+CAN-0169,Candidate 169,Career Site,Karaganda
+CAN-0170,Candidate 170,Job Board,Almaty
+CAN-0171,Candidate 171,Career Site,Remote
+CAN-0172,Candidate 172,Agency,Karaganda
+CAN-0173,Candidate 173,Referral,Almaty
+CAN-0174,Candidate 174,Career Site,Astana
+CAN-0175,Candidate 175,Agency,Karaganda
+CAN-0176,Candidate 176,Job Board,
+CAN-0177,Candidate 177,Agency,Karaganda
+CAN-0178,Candidate 178,Job Board,Almaty
+CAN-0179,Candidate 179,Career Site,Almaty
+CAN-0180,Candidate 180,Job Board,Astana
+CAN-0181,Candidate 181,Job Board,Karaganda
+CAN-0182,Candidate 182,Agency,Astana
+CAN-0183,Candidate 183,Job Board,Karaganda
+CAN-0184,Candidate 184,Career Site,Karaganda
+CAN-0185,Candidate 185,Career Site,Remote
+CAN-0186,Candidate 186,Agency,Astana
+CAN-0187,Candidate 187,Career Site,Almaty
+CAN-0188,Candidate 188,Career Site,Remote
+CAN-0189,Candidate 189,Career Site,Remote
+CAN-0190,Candidate 190,Referral,Karaganda
+CAN-0191,Candidate 191,Agency,Remote
+CAN-0192,Candidate 192,Career Site,Almaty
+CAN-0193,Candidate 193,Job Board,Karaganda
+CAN-0194,Candidate 194,Career Site,Astana
+CAN-0195,Candidate 195,Career Site,Astana
+CAN-0196,Candidate 196,Career Site,Almaty
+CAN-0197,Candidate 197,Job Board,Almaty
+CAN-0198,Candidate 198,Agency,Karaganda
+CAN-0199,Candidate 199,Referral,Karaganda
+CAN-0200,Candidate 200,Job Board,Almaty
+CAN-0201,Candidate 201,Job Board,Remote
+CAN-0202,Candidate 202,Referral,Karaganda
+CAN-0203,Candidate 203,Referral,Almaty
+CAN-0204,Candidate 204,Referral,Karaganda
+CAN-0205,Candidate 205,Career Site,Astana
+CAN-0206,Candidate 206,Referral,Almaty
+CAN-0207,Candidate 207,Job Board,Karaganda
+CAN-0208,Candidate 208,Agency,Karaganda
+CAN-0209,Candidate 209,Career Site,Karaganda
+CAN-0210,Candidate 210,Job Board,Karaganda
+CAN-0211,Candidate 211,Referral,Karaganda
+CAN-0212,Candidate 212,Referral,Remote
+CAN-0213,Candidate 213,Job Board,Remote
+CAN-0214,Candidate 214,Job Board,Almaty
+CAN-0215,Candidate 215,Referral,Almaty
+CAN-0216,Candidate 216,Referral,Astana
+CAN-0217,Candidate 217,Job Board,Remote
+CAN-0218,Candidate 218,Job Board,Astana
+CAN-0219,Candidate 219,Career Site,Almaty
+CAN-0220,Candidate 220,Job Board,Remote
+CAN-0221,Candidate 221,Career Site,Astana
+CAN-0222,Candidate 222,Agency,Almaty
+CAN-0223,Candidate 223,Job Board,Karaganda
+CAN-0224,Candidate 224,Referral,Almaty
+CAN-0225,Candidate 225,Job Board,Astana
+CAN-0226,Candidate 226,Referral,Astana
+CAN-0227,Candidate 227,Job Board,Karaganda
+CAN-0228,Candidate 228,Job Board,Karaganda
+CAN-0229,Candidate 229,Referral,Astana
+CAN-0230,Candidate 230,Job Board,Astana
+CAN-0231,Candidate 231,Career Site,
+CAN-0232,Candidate 232,Job Board,Almaty
+CAN-0233,Candidate 233,Career Site,Remote
+CAN-0234,Candidate 234,Referral,Karaganda
+CAN-0235,Candidate 235,Agency,Remote
+CAN-0236,Candidate 236,Referral,Remote
+CAN-0237,Candidate 237,Career Site,Karaganda
+CAN-0238,Candidate 238,Referral,Astana
+CAN-0239,Candidate 239,Agency,Remote
+CAN-0240,Candidate 240,Career Site,Astana
+CAN-0241,Candidate 241,Job Board,Almaty
+CAN-0242,Candidate 242,Job Board,Almaty
+CAN-0243,Candidate 243,Job Board,Astana
+CAN-0244,Candidate 244,Referral,Astana
+CAN-0245,Candidate 245,Job Board,Karaganda
+CAN-0246,Candidate 246,Job Board,Almaty
+CAN-0247,Candidate 247,Job Board,Almaty
+CAN-0248,Candidate 248,Job Board,Remote
+CAN-0249,Candidate 249,Career Site,Astana
+CAN-0250,Candidate 250,Agency,Astana
+CAN-0251,Candidate 251,Job Board,Karaganda
+CAN-0252,Candidate 252,Job Board,Karaganda
+CAN-0253,Candidate 253,Job Board,Astana
+CAN-0254,Candidate 254,Job Board,Almaty
+CAN-0255,Candidate 255,Career Site,Almaty
+CAN-0256,Candidate 256,Career Site,Almaty
+CAN-0257,Candidate 257,Career Site,Karaganda
+CAN-0258,Candidate 258,Job Board,Almaty
+CAN-0259,Candidate 259,Career Site,
+CAN-0260,Candidate 260,Job Board,Karaganda
+CAN-0261,Candidate 261,Referral,Remote
+CAN-0262,Candidate 262,Career Site,Karaganda
+CAN-0263,Candidate 263,Referral,Karaganda
+CAN-0264,Candidate 264,Job Board,Almaty
+CAN-0265,Candidate 265,Career Site,Astana
+CAN-0266,Candidate 266,Referral,Karaganda
+CAN-0267,Candidate 267,Career Site,Karaganda
+CAN-0268,Candidate 268,Agency,Karaganda
+CAN-0269,Candidate 269,Referral,Almaty
+CAN-0270,Candidate 270,Career Site,Karaganda
+CAN-0271,Candidate 271,Agency,Karaganda
+CAN-0272,Candidate 272,Referral,Remote
+CAN-0273,Candidate 273,Job Board,Remote
+CAN-0274,Candidate 274,Job Board,Karaganda
+CAN-0275,Candidate 275,Career Site,Almaty
+CAN-0276,Candidate 276,Agency,
+CAN-0277,Candidate 277,Job Board,Astana
+CAN-0278,Candidate 278,Referral,Astana
+CAN-0279,Candidate 279,Agency,Remote
+CAN-0280,Candidate 280,Agency,Almaty
+CAN-0281,Candidate 281,Career Site,Remote
+CAN-0282,Candidate 282,Referral,Almaty
+CAN-0283,Candidate 283,Referral,Karaganda
+CAN-0284,Candidate 284,Job Board,Astana
+CAN-0285,Candidate 285,Referral,Astana
+CAN-0286,Candidate 286,Referral,Remote
+CAN-0287,Candidate 287,Career Site,Astana
+CAN-0288,Candidate 288,Referral,Almaty
+CAN-0289,Candidate 289,Job Board,Almaty
+CAN-0290,Candidate 290,Career Site,Almaty
+CAN-0291,Candidate 291,Career Site,Almaty
+CAN-0292,Candidate 292,Job Board,Astana
+CAN-0293,Candidate 293,Career Site,
+CAN-0294,Candidate 294,Agency,Almaty
+CAN-0295,Candidate 295,Job Board,Karaganda
+CAN-0296,Candidate 296,Agency,Astana
+CAN-0297,Candidate 297,Career Site,Remote
+CAN-0298,Candidate 298,Job Board,Remote
+CAN-0299,Candidate 299,Job Board,Astana
+CAN-0300,Candidate 300,Agency,Remote
+CAN-0301,Candidate 301,Job Board,Almaty
+CAN-0302,Candidate 302,Career Site,Almaty
+CAN-0303,Candidate 303,Job Board,Remote
+CAN-0304,Candidate 304,Job Board,Karaganda
+CAN-0305,Candidate 305,Referral,Almaty
+CAN-0306,Candidate 306,Referral,Remote
+CAN-0307,Candidate 307,Career Site,Almaty
+CAN-0308,Candidate 308,Referral,Remote
+CAN-0309,Candidate 309,Career Site,Remote
+CAN-0310,Candidate 310,Job Board,Remote
+CAN-0311,Candidate 311,Referral,
+CAN-0312,Candidate 312,Job Board,Astana
+CAN-0313,Candidate 313,Job Board,Karaganda
+CAN-0314,Candidate 314,Job Board,Karaganda
+CAN-0315,Candidate 315,Job Board,Astana
+CAN-0316,Candidate 316,Job Board,Almaty
+CAN-0317,Candidate 317,Job Board,Karaganda
+CAN-0318,Candidate 318,Career Site,Almaty
+CAN-0319,Candidate 319,Career Site,Remote
+CAN-0320,Candidate 320,Job Board,Almaty
+CAN-0321,Candidate 321,Agency,Almaty
+CAN-0322,Candidate 322,Referral,Astana
+CAN-0323,Candidate 323  ,Job Board,Remote
+CAN-0324,Candidate 324,Referral,Remote
+CAN-0325,Candidate 325,Referral,Almaty
+CAN-0326,Candidate 326,Career Site,Astana
+CAN-0327,Candidate 327,Career Site,Almaty
+CAN-0328,Candidate 328,Referral,Remote
+CAN-0329,Candidate 329,Job Board,Almaty
+CAN-0330,Candidate 330,Agency,Astana
+CAN-0331,Candidate 331,Job Board,Astana
+CAN-0332,Candidate 332,Referral,Almaty
+CAN-0333,Candidate 333,Job Board,Remote
+CAN-0334,Candidate 334,Job Board,Karaganda
+CAN-0335,Candidate 335,Referral,Remote
+CAN-0336,Candidate 336,Referral,Almaty
+CAN-0337,Candidate 337,Referral,Karaganda
+CAN-0338,Candidate 338,Job Board,Remote
+CAN-0339,Candidate 339,Referral,Karaganda
+CAN-0340,Candidate 340,Referral,Almaty
+CAN-0341,Candidate 341,Job Board,Almaty
+CAN-0342,Candidate 342,Career Site,Remote
+CAN-0343,Candidate 343,Referral,Astana
+CAN-0344,Candidate 344,Job Board,Almaty
+CAN-0345,Candidate 345,Agency,Remote
+CAN-0346,Candidate 346,Job Board,Karaganda
+CAN-0347,Candidate 347,Career Site,Remote
+CAN-0348,Candidate 348,Career Site,Astana
+CAN-0349,Candidate 349,Career Site,Remote
+CAN-0350,Candidate 350,Job Board,Almaty
+CAN-0351,Candidate 351,Career Site,Remote
+CAN-0352,Candidate 352,Job Board,Karaganda
+CAN-0353,Candidate 353,Career Site,Astana
+CAN-0354,Candidate 354,Career Site,Remote
+CAN-0355,Candidate 355,Referral,Almaty
+CAN-0356,Candidate 356,Career Site,Almaty
+CAN-0357,Candidate 357,Job Board,Karaganda
+CAN-0358,Candidate 358,Job Board,Remote
+CAN-0359,Candidate 359,Career Site,Karaganda
+CAN-0360,Candidate 360,Referral,Almaty
+CAN-0361,Candidate 361,Agency,Remote
+CAN-0362,Candidate 362,Career Site,Remote
+CAN-0363,Candidate 363,Job Board,Karaganda
+CAN-0364,Candidate 364,Job Board,Almaty
+CAN-0365,Candidate 365,Career Site,Astana
+CAN-0366,Candidate 366,Job Board,Astana
+CAN-0367,Candidate 367,Referral,Almaty
+CAN-0368,Candidate 368,Agency,Almaty
+CAN-0369,Candidate 369,Job Board,Almaty
+CAN-0370,Candidate 370,Job Board,Astana
+CAN-0371,Candidate 371,Job Board,Karaganda
+CAN-0372,Candidate 372,Referral,Astana
+CAN-0373,Candidate 373,Career Site,Astana
+CAN-0374,Candidate 374,Career Site,Almaty
+CAN-0375,Candidate 375,Job Board,Karaganda
+CAN-0376,Candidate 376,Referral,Astana
+CAN-0377,Candidate 377,Job Board,Karaganda
+CAN-0378,Candidate 378,Career Site,Karaganda
+CAN-0379,Candidate 379,Career Site,Remote
+CAN-0380,Candidate 380,Job Board,Karaganda
+CAN-0381,Candidate 381,Job Board,Astana
+CAN-0382,Candidate 382,Referral,Almaty
+CAN-0383,Candidate 383,Career Site,Remote
+CAN-0384,Candidate 384,Job Board,Astana
+CAN-0385,Candidate 385,Referral,Remote
+CAN-0386,Candidate 386,Career Site,Almaty
+CAN-0387,Candidate 387,Referral,Astana
+CAN-0388,Candidate 388,Referral,Astana
+CAN-0389,Candidate 389,Referral,Remote
+CAN-0390,Candidate 390,Career Site,Remote
+CAN-0391,Candidate 391,Career Site,Almaty
+CAN-0392,Candidate 392,Agency,Almaty
+CAN-0393,Candidate 393,Referral,Remote
+CAN-0394,Candidate 394,Job Board,Almaty
+CAN-0395,Candidate 395,Job Board,Remote
+CAN-0396,Candidate 396,Career Site,Almaty
+CAN-0397,Candidate 397,Career Site,Astana
+CAN-0398,Candidate 398,Job Board,Karaganda
+CAN-0399,Candidate 399,Referral,Almaty
+CAN-0400,Candidate 400,Referral,Remote
+CAN-0401,Candidate 401,Referral,Remote
+CAN-0402,Candidate 402,Job Board,Almaty
+CAN-0403,Candidate 403,Career Site,Karaganda
+CAN-0404,Candidate 404,Agency,Astana
+CAN-0405,Candidate 405,Career Site,Astana
+CAN-0406,Candidate 406,Referral,Astana
+CAN-0407,Candidate 407  ,Referral,Remote
+CAN-0408,Candidate 408,Referral,Astana
+CAN-0409,Candidate 409,Job Board,Almaty
+CAN-0410,Candidate 410,Referral,Karaganda
+CAN-0411,Candidate 411,Referral,Almaty
+CAN-0412,Candidate 412,Career Site,Astana
+CAN-0413,Candidate 413,Job Board,Astana
+CAN-0414,Candidate 414,Agency,Almaty
+CAN-0415,Candidate 415,Career Site,Karaganda
+CAN-0416,Candidate 416,Job Board,Almaty
+CAN-0417,Candidate 417,Job Board,Karaganda
+CAN-0418,Candidate 418,Job Board,Remote
+CAN-0419,Candidate 419,Job Board,Karaganda
+CAN-0420,Candidate 420,Referral,Remote
+CAN-0421,Candidate 421,Job Board,Karaganda
+CAN-0422,Candidate 422,Career Site,Astana
+CAN-0423,Candidate 423,Referral,Karaganda
+CAN-0424,Candidate 424,Agency,Almaty
+CAN-0425,Candidate 425,Referral,Karaganda
+CAN-0426,Candidate 426,Career Site,Remote
+CAN-0427,Candidate 427,Agency,Karaganda
+CAN-0428,Candidate 428,Job Board,Almaty
+CAN-0429,Candidate 429,Referral,Remote
+CAN-0430,Candidate 430,Job Board,Almaty
+CAN-0431,Candidate 431,Job Board,Almaty
+CAN-0432,Candidate 432,Job Board,Karaganda
+CAN-0433,Candidate 433,Agency,Almaty
+CAN-0434,Candidate 434,Job Board,Astana
+CAN-0435,Candidate 435,Referral,Astana
+CAN-0436,Candidate 436,Agency,Almaty
+CAN-0437,Candidate 437,Job Board,Almaty
+CAN-0438,Candidate 438,Job Board,Almaty
+CAN-0439,Candidate 439,Job Board,Karaganda
+CAN-0440,Candidate 440,Job Board,Karaganda
+CAN-0441,Candidate 441,Career Site,Karaganda
+CAN-0442,Candidate 442,Job Board,Almaty
+CAN-0443,Candidate 443,Job Board,Astana
+CAN-0444,Candidate 444,Career Site,Remote
+CAN-0445,Candidate 445,Career Site,Karaganda
+CAN-0446,Candidate 446,Career Site,Almaty
+CAN-0447,Candidate 447,Career Site,Karaganda
+CAN-0448,Candidate 448,Career Site,Karaganda
+CAN-0449,Candidate 449,Referral,Karaganda
+CAN-0450,Candidate 450,Career Site,Remote
+CAN-0451,Candidate 451,Referral,Karaganda
+CAN-0452,Candidate 452,Job Board,Karaganda
+CAN-0453,Candidate 453,Career Site,Almaty
+CAN-0454,Candidate 454,Job Board,Astana
+CAN-0455,Candidate 455,Referral,Almaty
+CAN-0456,Candidate 456,Referral,Almaty
+CAN-0457,Candidate 457,Career Site,Remote
+CAN-0458,Candidate 458,Job Board,Almaty
+CAN-0459,Candidate 459,Career Site,Remote
+CAN-0460,Candidate 460,Career Site,Karaganda
+CAN-0461,Candidate 461,Job Board,Karaganda
+CAN-0462,Candidate 462,Job Board,Almaty
+CAN-0463,Candidate 463,Referral,Remote
+CAN-0464,Candidate 464,Career Site,Remote
+CAN-0465,Candidate 465,Referral,Almaty
+CAN-0466,Candidate 466,Referral,Karaganda
+CAN-0467,Candidate 467,Agency,Remote
+CAN-0468,Candidate 468,Referral,Astana
+CAN-0469,Candidate 469,Job Board,Remote
+CAN-0470,Candidate 470,Job Board,Remote
+CAN-0471,Candidate 471,Career Site,Karaganda
+CAN-0472,Candidate 472,Career Site,Remote
+CAN-0473,Candidate 473,Referral,Karaganda
+CAN-0474,Candidate 474,Career Site,Astana
+CAN-0475,Candidate 475,Career Site,Karaganda
+CAN-0476,Candidate 476,Job Board,Karaganda
+CAN-0477,Candidate 477,Job Board,Remote
+CAN-0478,Candidate 478,Career Site,Almaty
+CAN-0479,Candidate 479,Job Board,Karaganda
+CAN-0480,Candidate 480,Career Site,Remote
+CAN-0481,Candidate 481,Career Site,Remote
+CAN-0482,Candidate 482,Referral,Remote
+CAN-0483,Candidate 483,Job Board,Astana
+CAN-0484,Candidate 484,Career Site,Almaty
+CAN-0485,Candidate 485,Referral,Remote
+CAN-0486,Candidate 486,Referral,Almaty
+CAN-0487,Candidate 487,Job Board,Astana
+CAN-0488,Candidate 488,Job Board,Remote
+CAN-0489,Candidate 489,Career Site,Almaty
+CAN-0490,Candidate 490,Career Site,Remote
+CAN-0491,Candidate 491,Career Site,Almaty
+CAN-0492,Candidate 492,Career Site,Karaganda
+CAN-0493,Candidate 493,Job Board,Almaty
+CAN-0494,Candidate 494,Career Site,Karaganda
+CAN-0495,Candidate 495,Referral,Remote
+CAN-0496,Candidate 496,Referral,Almaty
+CAN-0497,Candidate 497,Career Site,Karaganda
+CAN-0498,Candidate 498,Agency,Remote
+CAN-0499,Candidate 499,Job Board,Remote
+CAN-0500,Candidate 500,Job Board,Remote
+CAN-0501,Candidate 501,Job Board,Remote
+CAN-0502,Candidate 502,Job Board,Almaty
+CAN-0503,Candidate 503,Job Board,Astana
+CAN-0504,Candidate 504,Job Board,Remote
+CAN-0505,Candidate 505,Career Site,Remote
+CAN-0506,Candidate 506,Referral,Karaganda
+CAN-0507,Candidate 507,Career Site,Astana
+CAN-0508,Candidate 508,Referral,Remote
+CAN-0509,Candidate 509,Job Board,Karaganda
+CAN-0510,Candidate 510,Career Site,Karaganda
+CAN-0511,Candidate 511,Job Board,Almaty
+CAN-0512,Candidate 512,Career Site,
+CAN-0513,Candidate 513,Job Board,Karaganda
+CAN-0514,Candidate 514,Job Board,Remote
+CAN-0515,Candidate 515,Job Board,Karaganda
+CAN-0516,Candidate 516,Agency,Almaty
+CAN-0517,Candidate 517,Job Board,Astana
+CAN-0518,Candidate 518,Agency,Remote
+CAN-0519,Candidate 519  ,Job Board,Almaty
+CAN-0520,Candidate 520,Job Board,Karaganda
+CAN-0521,Candidate 521,Career Site,Almaty
+CAN-0522,Candidate 522,Job Board,Karaganda
+CAN-0523,Candidate 523,Referral,Remote
+CAN-0524,Candidate 524,Job Board,Astana
+CAN-0525,Candidate 525,Career Site,Almaty
+CAN-0526,Candidate 526,Job Board,Astana
+CAN-0527,Candidate 527,Agency,Astana
+CAN-0528,Candidate 528,Referral,Remote
+CAN-0529,Candidate 529,Agency,Karaganda
+CAN-0530,Candidate 530,Career Site,Remote
+CAN-0531,Candidate 531,Job Board,Astana
+CAN-0532,Candidate 532,Career Site,Karaganda
+CAN-0533,Candidate 533,Job Board,Almaty
+CAN-0534,Candidate 534,Job Board,Astana
+CAN-0535,Candidate 535,Agency,Almaty
+CAN-0536,Candidate 536,Job Board,Remote
+CAN-0537,Candidate 537,Referral,Astana
+CAN-0538,Candidate 538,Career Site,Almaty
+CAN-0539,Candidate 539,Job Board,Karaganda
+CAN-0540,Candidate 540,Career Site,Remote
+CAN-0541,Candidate 541,Job Board,Almaty
+CAN-0542,Candidate 542,Referral,Karaganda
+CAN-0543,Candidate 543,Job Board,Astana
+CAN-0544,Candidate 544,Career Site,Karaganda
+CAN-0545,Candidate 545,Agency,Almaty
+CAN-0546,Candidate 546,Job Board,Karaganda
+CAN-0547,Candidate 547,Job Board,Karaganda
+CAN-0548,Candidate 548,Referral,Astana
+CAN-0549,Candidate 549,Agency,Karaganda
+CAN-0550,Candidate 550,Agency,Remote
+CAN-0551,Candidate 551,Referral,Astana
+CAN-0552,Candidate 552,Agency,Almaty
+CAN-0553,Candidate 553,Referral,Almaty
+CAN-0554,Candidate 554,Job Board,Astana
+CAN-0555,Candidate 555,Job Board,Karaganda
+CAN-0556,Candidate 556,Career Site,Remote
+CAN-0557,Candidate 557,Referral,Remote
+CAN-0558,Candidate 558,Career Site,Remote
+CAN-0559,Candidate 559,Referral,Astana
+CAN-0560,Candidate 560,Job Board,Astana
+CAN-0561,Candidate 561,Career Site,Karaganda
+CAN-0562,Candidate 562,Career Site,Remote
+CAN-0563,Candidate 563,Job Board,Karaganda
+CAN-0564,Candidate 564,Job Board,Karaganda
+CAN-0565,Candidate 565,Career Site,Remote
+CAN-0566,Candidate 566,Agency,Almaty
+CAN-0567,Candidate 567,Career Site,Remote
+CAN-0568,Candidate 568,Job Board,Remote
+CAN-0569,Candidate 569,Career Site,Almaty
+CAN-0570,Candidate 570,Career Site,Remote
+CAN-0571,Candidate 571,Job Board,Astana
+CAN-0572,Candidate 572,Career Site,Remote
+CAN-0573,Candidate 573,Career Site,Karaganda
+CAN-0574,Candidate 574,Career Site,Astana
+CAN-0575,Candidate 575,Career Site,Remote
+CAN-0576,Candidate 576,Referral,Remote
+CAN-0577,Candidate 577,Job Board,Karaganda
+CAN-0578,Candidate 578,Agency,Karaganda
+CAN-0579,Candidate 579,Job Board,Almaty
+CAN-0580,Candidate 580,Job Board,Almaty
+CAN-0581,Candidate 581,Career Site,Karaganda
+CAN-0582,Candidate 582,Job Board,Remote
+CAN-0583,Candidate 583,Career Site,Astana
+CAN-0584,Candidate 584,Career Site,Almaty
+CAN-0585,Candidate 585,Career Site,Karaganda
+CAN-0586,Candidate 586,Job Board,Astana
+CAN-0587,Candidate 587,Job Board,Astana
+CAN-0588,Candidate 588,Career Site,Astana
+CAN-0589,Candidate 589,Career Site,Almaty
+CAN-0590,Candidate 590,Referral,Astana
+CAN-0591,Candidate 591,Career Site,Astana
+CAN-0592,Candidate 592,Job Board,Almaty
+CAN-0593,Candidate 593,Referral,Remote
+CAN-0594,Candidate 594,Agency,Astana
+CAN-0595,Candidate 595,Referral,Karaganda
+CAN-0596,Candidate 596,Job Board,Karaganda
+CAN-0597,Candidate 597,Job Board,Almaty
+CAN-0598,Candidate 598,Referral,Astana
+CAN-0599,Candidate 599,Career Site,Remote
+CAN-0600,Candidate 600,Job Board,Almaty
+CAN-0601,Candidate 601,Job Board,Karaganda
+CAN-0602,Candidate 602,Job Board,Almaty
+CAN-0603,Candidate 603,Career Site,Remote
+CAN-0604,Candidate 604,Job Board,Karaganda
+CAN-0605,Candidate 605,Job Board,Remote
+CAN-0606,Candidate 606,Job Board,Remote
+CAN-0607,Candidate 607,Career Site,Karaganda
+CAN-0608,Candidate 608,Referral,Remote
+CAN-0609,Candidate 609,Job Board,Astana
+CAN-0610,Candidate 610,Agency,Almaty
+CAN-0611,Candidate 611,Job Board,Almaty
+CAN-0612,Candidate 612,Career Site,Astana
+CAN-0613,Candidate 613,Job Board,Almaty
+CAN-0614,Candidate 614,Career Site,Almaty
+CAN-0615,Candidate 615,Career Site,Karaganda
+CAN-0616,Candidate 616,Referral,Karaganda
+CAN-0617,Candidate 617,Job Board,Remote
+CAN-0618,Candidate 618,Referral,Almaty
+CAN-0619,Candidate 619,Career Site,Astana
+CAN-0620,Candidate 620,Career Site,Remote
+CAN-0621,Candidate 621,Career Site,Remote
+CAN-0622,Candidate 622,Agency,Astana
+CAN-0623,Candidate 623,Agency,Karaganda
+CAN-0624,Candidate 624,Agency,Karaganda
+CAN-0625,Candidate 625,Career Site,Astana
+CAN-0626,Candidate 626,Referral,Almaty
+CAN-0627,Candidate 627,Career Site,Remote
+CAN-0628,Candidate 628,Career Site,Astana
+CAN-0629,Candidate 629,Job Board,Remote
+CAN-0630,Candidate 630,Job Board,Almaty
+CAN-0631,Candidate 631,Career Site,Astana
+CAN-0632,Candidate 632,Career Site,Almaty
+CAN-0633,Candidate 633,Referral,Almaty
+CAN-0634,Candidate 634,Career Site,Astana
+CAN-0635,Candidate 635,Job Board,Astana
+CAN-0636,Candidate 636,Career Site,Almaty
+CAN-0637,Candidate 637,Referral,Almaty
+CAN-0638,Candidate 638,Job Board,Astana
+CAN-0639,Candidate 639,Career Site,Almaty
+CAN-0640,Candidate 640,Career Site,Karaganda
+CAN-0641,Candidate 641,Career Site,Remote
+CAN-0642,Candidate 642,Referral,Karaganda
+CAN-0643,Candidate 643,Career Site,Karaganda
+CAN-0644,Candidate 644,Agency,Karaganda
+CAN-0645,Candidate 645,Job Board,Remote
+CAN-0646,Candidate 646,Job Board,Astana
+CAN-0647,Candidate 647,Job Board,Almaty
+CAN-0648,Candidate 648,Job Board,Remote
+CAN-0649,Candidate 649,Referral,Almaty
+CAN-0650,Candidate 650,Career Site,Karaganda
+CAN-0651,Candidate 651,Job Board,Astana
+CAN-0652,Candidate 652,Career Site,Almaty
+CAN-0653,Candidate 653,Referral,Remote
+CAN-0654,Candidate 654,Job Board,Astana
+CAN-0655,Candidate 655,Career Site,Almaty
+CAN-0656,Candidate 656,Referral,Astana
+CAN-0657,Candidate 657,Job Board,Remote
+CAN-0658,Candidate 658,Agency,Remote
+CAN-0659,Candidate 659,Job Board,Almaty
+CAN-0660,Candidate 660,Referral,Almaty
+CAN-0661,Candidate 661,Job Board,Astana
+CAN-0662,Candidate 662,Job Board,
+CAN-0663,Candidate 663,Job Board,Karaganda
+CAN-0664,Candidate 664,Job Board,Almaty
+CAN-0665,Candidate 665,Job Board,Remote
+CAN-0666,Candidate 666,Career Site,Karaganda
+CAN-0667,Candidate 667,Career Site,Remote
+CAN-0668,Candidate 668,Referral,Almaty
+CAN-0669,Candidate 669,Job Board,Karaganda
+CAN-0670,Candidate 670,Career Site,Remote
+CAN-0671,Candidate 671,Career Site,Remote
+CAN-0672,Candidate 672,Job Board,Almaty
+CAN-0673,Candidate 673,Agency,Astana
+CAN-0674,Candidate 674,Career Site,Almaty
+CAN-0675,Candidate 675,Career Site,Astana
+CAN-0676,Candidate 676,Job Board,Almaty
+CAN-0677,Candidate 677,Referral,Almaty
+CAN-0678,Candidate 678,Career Site,Astana
+CAN-0679,Candidate 679  ,Job Board,Astana
+CAN-0680,Candidate 680,Job Board,Remote
+CAN-0681,Candidate 681,Referral,Astana
+CAN-0682,Candidate 682,Job Board,Almaty
+CAN-0683,Candidate 683,Job Board,Almaty
+CAN-0684,Candidate 684,Career Site,Karaganda
+CAN-0685,Candidate 685,Career Site,Karaganda
+CAN-0686,Candidate 686,Job Board,Astana
+CAN-0687,Candidate 687,Job Board,Karaganda
+CAN-0688,Candidate 688,Career Site,Karaganda
+CAN-0689,Candidate 689,Referral,Almaty
+CAN-0690,Candidate 690,Agency,Almaty
+CAN-0691,Candidate 691,Job Board,Remote
+CAN-0692,Candidate 692,Agency,Almaty
+CAN-0693,Candidate 693,Career Site,Almaty
+CAN-0694,Candidate 694,Job Board,Remote
+CAN-0695,Candidate 695,Job Board,Astana
+CAN-0696,Candidate 696,Job Board,Almaty
+CAN-0697,Candidate 697,Job Board,Astana
+CAN-0698,Candidate 698,Referral,Almaty
+CAN-0699,Candidate 699,Referral,Karaganda
+CAN-0700,Candidate 700,Career Site,Remote
+CAN-0701,Candidate 701,Job Board,Astana
+CAN-0702,Candidate 702,Referral,Astana
+CAN-0703,Candidate 703,Job Board,Astana
+CAN-0704,Candidate 704,Career Site,Astana
+CAN-0705,Candidate 705  ,Career Site,Karaganda
+CAN-0706,Candidate 706,Career Site,Astana
+CAN-0707,Candidate 707,Job Board,
+CAN-0708,Candidate 708,Job Board,Astana
+CAN-0709,Candidate 709,Referral,Astana
+CAN-0710,Candidate 710,Referral,Remote
+CAN-0711,Candidate 711,Job Board,Astana
+CAN-0712,Candidate 712,Agency,Almaty
+CAN-0713,Candidate 713,Agency,Astana
+CAN-0714,Candidate 714,Career Site,Almaty
+CAN-0715,Candidate 715,Job Board,Astana
+CAN-0716,Candidate 716,Job Board,Astana
+CAN-0717,Candidate 717,Job Board,Remote
+CAN-0718,Candidate 718,Agency,
+CAN-0719,Candidate 719,Job Board,Karaganda
+CAN-0720,Candidate 720,Job Board,Remote
+CAN-0721,Candidate 721,Career Site,Karaganda
+CAN-0722,Candidate 722,Job Board,Remote
+CAN-0723,Candidate 723,Job Board,Astana
+CAN-0724,Candidate 724,Referral,Remote
+CAN-0725,Candidate 725,Job Board,Remote
+CAN-0726,Candidate 726,Career Site,Karaganda
+CAN-0727,Candidate 727,Job Board,Almaty
+CAN-0728,Candidate 728,Referral,Remote
+CAN-0729,Candidate 729,Agency,Remote
+CAN-0730,Candidate 730,Job Board,Karaganda
+CAN-0731,Candidate 731,Referral,Almaty
+CAN-0732,Candidate 732,Referral,Karaganda
+CAN-0733,Candidate 733,Job Board,Almaty
+CAN-0734,Candidate 734,Agency,Remote
+CAN-0735,Candidate 735,Job Board,Almaty
+CAN-0736,Candidate 736,Job Board,Astana
+CAN-0737,Candidate 737,Job Board,Remote
+CAN-0738,Candidate 738,Job Board,Astana
+CAN-0739,Candidate 739,Job Board,Remote
+CAN-0740,Candidate 740,Referral,Almaty
+CAN-0741,Candidate 741,Agency,Almaty
+CAN-0742,Candidate 742,Referral,Karaganda
+CAN-0743,Candidate 743,Job Board,Remote
+CAN-0744,Candidate 744,Job Board,Astana
+CAN-0745,Candidate 745,Career Site,Remote
+CAN-0746,Candidate 746,Agency,Remote
+CAN-0747,Candidate 747,Job Board,Karaganda
+CAN-0748,Candidate 748,Job Board,Karaganda
+CAN-0749,Candidate 749,Job Board,Remote
+CAN-0750,Candidate 750,Job Board,Almaty
+CAN-0751,Candidate 751,Agency,Karaganda
+CAN-0752,Candidate 752,Referral,Remote
+CAN-0753,Candidate 753,Agency,Remote
+CAN-0754,Candidate 754,Career Site,Remote
+CAN-0755,Candidate 755,Career Site,Almaty
+CAN-0756,Candidate 756,Agency,Karaganda
+CAN-0757,Candidate 757,Referral,Karaganda
+CAN-0758,Candidate 758,Job Board,Astana
+CAN-0759,Candidate 759,Career Site,Remote
+CAN-0760,Candidate 760,Career Site,Astana
+CAN-0761,Candidate 761,Agency,Remote
+CAN-0762,Candidate 762,Referral,Almaty
+CAN-0763,Candidate 763,Referral,Remote
+CAN-0764,Candidate 764,Job Board,Remote
+CAN-0765,Candidate 765,Referral,Karaganda
+CAN-0766,Candidate 766,Referral,Almaty
+CAN-0767,Candidate 767,Referral,Astana
+CAN-0768,Candidate 768,Referral,Astana
+CAN-0769,Candidate 769,Job Board,Karaganda
+CAN-0770,Candidate 770,Referral,Remote
+CAN-0771,Candidate 771,Job Board,Karaganda
+CAN-0772,Candidate 772,Referral,Karaganda
+CAN-0773,Candidate 773,Career Site,Astana
+CAN-0774,Candidate 774,Career Site,Karaganda
+CAN-0775,Candidate 775,Referral,Almaty
+CAN-0776,Candidate 776,Referral,Almaty
+CAN-0777,Candidate 777,Referral,
+CAN-0778,Candidate 778,Career Site,Astana
+CAN-0779,Candidate 779,Job Board,Karaganda
+CAN-0780,Candidate 780,Job Board,Astana
+CAN-0781,Candidate 781,Job Board,Karaganda
+CAN-0782,Candidate 782,Career Site,Remote
+CAN-0783,Candidate 783,Job Board,Remote
+CAN-0784,Candidate 784,Referral,Almaty
+CAN-0785,Candidate 785,Referral,Karaganda
+CAN-0786,Candidate 786,Job Board,Astana
+CAN-0787,Candidate 787,Job Board,Remote
+CAN-0788,Candidate 788,Job Board,Karaganda
+CAN-0789,Candidate 789,Career Site,Karaganda
+CAN-0790,Candidate 790,Agency,Almaty
+CAN-0791,Candidate 791,Referral,Karaganda
+CAN-0792,Candidate 792,Career Site,Karaganda
+CAN-0793,Candidate 793,Referral,Astana
+CAN-0794,Candidate 794,Agency,Remote
+CAN-0795,Candidate 795  ,Referral,Remote
+CAN-0796,Candidate 796,Referral,Almaty
+CAN-0797,Candidate 797,Job Board,Almaty
+CAN-0798,Candidate 798,Job Board,Karaganda
+CAN-0799,Candidate 799,Career Site,Remote
+CAN-0800,Candidate 800,Referral,Almaty
+CAN-0234,Candidate 234,Referral,Karaganda
+CAN-0243,Candidate 243,Job Board,Astana
+CAN-0324,Candidate 324,Referral,Remote
+CAN-0014,Candidate 14,Career Site,Astana
+CAN-0166,Candidate 166,Job Board,Almaty
+CAN-0409,Candidate 409,Job Board,Almaty
+CAN-0448,Candidate 448,Career Site,Karaganda
+CAN-0788,Candidate 788,Job Board,Karaganda

@@ -1,0 +1,16 @@
+carrier_id,carrier_name,transport_type
+CAR-0001,Carrier 1,Truck
+CAR-0002,Carrier 2,Van
+CAR-0003,Carrier 3,Rail
+CAR-0004,Carrier 4,Air
+CAR-0005,Carrier 5,Rail
+CAR-0006,Carrier 6,Truck
+CAR-0007,Carrier 7,Van
+CAR-0008,Carrier 8,Rail
+CAR-0009,Carrier 9,Rail
+CAR-0010,Carrier 10,Truck
+CAR-0011,Carrier 11,Air
+CAR-0012,Carrier 12,Air
+CAR-0013,Carrier 13,Rail
+CAR-0014,Carrier 14,Truck
+CAR-0015,Carrier 15,Van
